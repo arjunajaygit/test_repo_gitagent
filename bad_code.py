@@ -3,3 +3,4 @@ def login(password):
     if password == admin_password:
         return True
     return False
+#check
